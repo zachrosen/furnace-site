@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Furnace Privacy Policy</title>
+<meta name="description" content="How Furnace handles your information.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: dark; --bg:#1f2125; --ink:#f2f4f7; --soft:#a3a5aa; --faint:#76787e; --accent:#4fb3e8; --line:#35373c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--soft); font:16px/1.65 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+  header { display:flex; align-items:center; gap:12px; margin-bottom: 40px; }
+  header img { width:40px; height:40px; }
+  header a { color:var(--ink); text-decoration:none; font-weight:600; letter-spacing:.32em; text-transform:uppercase; font-size:15px; }
+  nav { margin-left:auto; display:flex; gap:18px; font-size:14px; }
+  nav a { color:var(--faint); text-decoration:none; } nav a:hover { color:var(--ink); }
+  h1 { color:var(--ink); font-size: 34px; line-height:1.2; letter-spacing:-.02em; margin:0 0 12px; }
+  h2 { color:var(--ink); font-size: 19px; margin: 34px 0 8px; }
+  h3 { color:var(--ink); font-size: 16px; margin: 22px 0 6px; }
+  a { color: var(--accent); }
+  strong { color: var(--ink); }
+  code { font-size: 14px; }
+  ul { padding-left: 20px; } li { margin: 4px 0; }
+  .lead { font-size: 19px; color: var(--ink); max-width: 600px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 32px 0; }
+  .card { border:1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .card b { display:block; color:var(--ink); margin-bottom:4px; }
+  footer { margin-top: 56px; padding-top: 18px; border-top:1px solid var(--line); font-size: 13px; color: var(--faint); display:flex; gap:16px; flex-wrap:wrap; }
+  footer a { color: var(--faint); }
+</style>
+</head>
+<body>
+<main>
+<header><img src="logo.svg" alt=""><a href="./">Furnace</a><nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<h1>Privacy Policy</h1>
+<p><em>Last updated: November 28, 2026 · Furnace (operated by Zach Rosen), New York, NY</em></p>
+<p>Furnace is an email app for Gmail and Google Workspace accounts. It runs on your Mac or iPhone. This policy explains what Furnace does with your information. In short: <strong>your mail goes only between your device and Google, and there is no Furnace server.</strong></p>
+<h2>What Furnace accesses</h2>
+<p>When you sign in with your Google account, you grant Furnace these Google permissions:</p>
+<ul>
+<li><strong>Gmail (read, label, archive, send, drafts).</strong> Used to show, sort, send and organize your mail.</li>
+<li><strong>Gmail filters.</strong> Used only to create and remove Furnace's own "Block" filters when you block a sender.</li>
+<li><strong>Contacts (read-only).</strong> Used to recognize people you know.</li>
+<li><strong>Calendar events.</strong> Used to show invites and RSVP.</li>
+<li><strong>Your name and email address.</strong></li>
+</ul>
+<p>Furnace never requests permission to permanently delete mail.</p>
+<h2>Where your data goes</h2>
+<ul>
+<li><strong>Your device and your mail providers.</strong> Furnace talks directly to Google's servers (and Yahoo's, if you add a Yahoo account; its app password is kept in your device's Keychain). There is no Furnace server, so the developer never receives your mail, contacts or calendar.</li>
+<li><strong>On your device.</strong> A local copy of recent mail is kept so the app is fast and works offline. It's encrypted (AES-256) with a key stored in the device Keychain. Signing out deletes the key, which makes the copy unreadable.</li>
+<li><strong>Optional AI features.</strong> If you turn on AI (sorting help, "Write with AI" drafts, Ask Furnace), Furnace sends the minimum text needed for that request directly to Anthropic's API:</li>
+<li><strong>Sorting:</strong> sender, subject and a short preview of unfamiliar emails.</li>
+<li><strong>Drafts:</strong> the recent messages in the thread you're replying to.</li>
+<li><strong>Ask Furnace:</strong> your question only.</li>
+</ul>
+<p>AI is off until you add <strong>your own</strong> Anthropic API key. Requests go from your device to Anthropic under your own agreement with Anthropic; the developer never sees them. Furnace uses only Anthropic's HIPAA-eligible API features, but if your mail contains regulated data (for example health records), use a key from an Anthropic organization with a signed BAA.</p>
+<ul>
+<li><strong>Opening links and images.</strong> Links you click open in your browser. Remote images in emails are blocked until you allow them, so senders can't track when you open their mail.</li>
+</ul>
+<h2>What Furnace does not do</h2>
+<ul>
+<li>No analytics, advertising, tracking or telemetry.</li>
+<li>No selling or sharing of your information.</li>
+<li>Email content is never included in app logs or diagnostics. "Copy diagnostics" and the Feedback button send only app state and a list of recent actions, never email content, and only when you choose to send them.</li>
+</ul>
+<h2>Your choices</h2>
+<ul>
+<li><strong>Sign out</strong> at any time to revoke Furnace's Google access and delete the local copy. You can also revoke access at myaccount.google.com/permissions.</li>
+<li><strong>AI features</strong> are optional and can be turned off in Furnace sorting (⌘K).</li>
+<li><strong>Updates</strong> install only when you choose.</li>
+<li><strong>Google API data.</strong> Furnace's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. It is never used for advertising or to train AI models.</li>
+</ul>
+<h2>Children</h2>
+<p>Furnace isn't intended for children under 13.</p>
+<h2>Changes</h2>
+<p>If this policy changes, we'll update this page and the date above.</p>
+<h2>Contact</h2>
+<p>Questions: <a href="mailto:zach.rosen@yahoo.com">zach.rosen@yahoo.com</a>.</p>
+<footer><span>Furnace</span><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></footer>
+</main>
+</body>
+</html>
